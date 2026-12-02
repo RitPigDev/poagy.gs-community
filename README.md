@@ -1,2 +1,3 @@
 # poagy.gs-community
-Community games for poagy.gs classic &amp; poagy.gs+
+This repository is the place where all community created games & poags will be housed.
+
